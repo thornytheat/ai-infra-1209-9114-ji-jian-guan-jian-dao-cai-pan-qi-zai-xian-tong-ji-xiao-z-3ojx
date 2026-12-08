@@ -1,0 +1,18 @@
+services:
+  fencing-piste-rank:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "22114:8000"
+    environment:
+      PYTHONPATH: /app/src
+      SALLE_POLICY_PATH: /app/configs/salle_rerank_policy.json
+      SALLE_STRIPS_SEED_PATH: /app/configs/fencing_strips_seed.json
+      SALLE_DB_PATH: /tmp/salle_piste.sqlite
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2).read()"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 3s

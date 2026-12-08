@@ -1,0 +1,39 @@
+{
+  "k": 4,
+  "queries": [
+    {
+      "query_id": "Q-MIXED-01",
+      "ranked_ids": ["PISTE-E01", "PISTE-F01", "PISTE-S01", "PISTE-F02"],
+      "ranked_weapons": ["epee", "foil", "sabre", "foil"],
+      "relevance_by_id": {
+        "PISTE-E01": 3,
+        "PISTE-F01": 2,
+        "PISTE-S01": 2,
+        "PISTE-F02": 1
+      }
+    },
+    {
+      "query_id": "Q-EMPTY-REL-02",
+      "ranked_ids": ["PISTE-F03", "PISTE-E02"],
+      "ranked_weapons": ["foil", "epee"],
+      "relevance_by_id": {
+        "PISTE-F03": 0,
+        "PISTE-E02": 0
+      }
+    },
+    {
+      "query_id": "Q-EMPTY-POOL-03",
+      "ranked_ids": [],
+      "ranked_weapons": [],
+      "relevance_by_id": {
+        "PISTE-F01": 2
+      }
+    },
+    {
+      "query_id": "Q-ALL-NEG-04",
+      "ranked_ids": ["PISTE-X1", "PISTE-X2", "PISTE-X3"],
+      "ranked_weapons": ["foil", "foil", "foil"],
+      "relevance_by_id": {}
+    }
+  ]
+}
